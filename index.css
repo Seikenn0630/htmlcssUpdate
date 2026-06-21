@@ -1,0 +1,16 @@
+.tab-item{
+    text-align: center;
+    color: var(--color-neutral-700);
+}
+.tab-item:hover{
+    background-color: var(--color-primary-900);
+    color: var(--color-neutral-0);
+}
+.tab-item.active{
+    background-color: var(--color-primary-900);
+    color: var(--color-neutral-0);
+}
+.tab-link{
+    display: block;
+    padding: 12px 0;
+}
